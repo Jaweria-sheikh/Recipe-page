@@ -1,0 +1,150 @@
+body{
+    background-color: rgb(240, 226, 206);
+}
+#main{
+    color: rgb(208, 151, 82);
+    font-family: Georgia;
+    font-size: 40px;
+    text-align: center;
+    text-decoration-line: underline;
+}
+.pics{
+    justify-content: center;
+    display: flex;        
+   margin-top: 50px;
+   height: 150px;
+   width: 150px;
+   margin-left: 520px;
+}
+#pic1{
+    border-radius: 5%;
+    box-shadow: 10px 10px 15px rgb(82, 81, 81);
+}
+#pic1:hover{
+     transform: scale(1.2);
+     cursor: pointer;
+}
+#pic2{
+     border-radius: 5%;
+     margin-left: 30px;
+      box-shadow: 10px 10px 15px rgb(82, 81, 81);
+}
+#pic2:hover{
+     transform: scale(1.2);
+     cursor: pointer;
+}
+#pic3{
+     border-radius: 5%;
+     margin-left: 30px;
+      box-shadow: 10px 10px 15px rgb(82, 81, 81);
+}
+#pic3:hover{
+     transform: scale(1.2);
+     cursor: pointer;
+}
+#pic4{
+     border-radius: 5%;
+     margin-left: 30px;
+      box-shadow: 10px 10px 15px rgb(82, 81, 81);
+}
+#pic4:hover{
+     transform: scale(1.2);
+     cursor: pointer;
+}
+.para{
+     text-align: center;
+     margin-top: 50px;
+     font-size: 20px;
+     margin-left: 30px;
+     margin-right: 30px;
+      font-family: "Delius", cursive;
+      font-weight: bold;
+      color: rgb(91, 90, 90);
+}
+h1{
+    font-family: cursive;
+}
+.prep{
+     border: 2px black solid;
+     border-radius: 8px;
+     padding: 15px;
+     background-color: rgb(240, 195, 141);
+     font-size: 16px;
+     box-shadow: 10px 10px 13px rgb(224, 169, 66);
+     margin-left: 20px;
+     margin-right: 30px;
+     margin-top: 70px;
+}
+.prep:hover{
+      background-color: rgb(236, 188, 98);
+     cursor: pointer;
+}
+.bold1{
+     font-size: 20px;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.ingredients{
+      border: 2px black solid;
+     border-radius: 8px;
+     padding: 15px;
+     background-color: rgb(160, 247, 238);
+     font-size: 16px;
+     box-shadow: 10px 10px 13px rgb(120, 219, 236);
+     margin-left: 20px;
+     margin-right: 30px;
+     margin-top: 70px;
+}
+.ingredients:hover{
+      background-color: rgb(138, 197, 248);
+     cursor: pointer;
+}
+.instruction{
+      border: 2px black solid;
+     border-radius: 8px;
+     padding: 15px;
+     background-color: rgb(247, 160, 240);
+     font-size: 16px;
+     box-shadow: 10px 10px 13px rgb(227, 126, 232);
+     margin-left: 20px;
+     margin-right: 30px;
+     margin-top: 70px;
+}
+.instruction:hover{
+      background-color: rgb(246, 97, 236);
+     cursor: pointer;
+}
+.bold{
+     color: rgb(243, 30, 30);
+     font-size: 18px;
+}
+.nutrition{
+       border: 2px black solid;
+     border-radius: 8px;
+     padding: 15px;
+     background-color: rgb(160, 247, 195);
+     font-size: 16px;
+     box-shadow: 10px 10px 13px rgb(126, 232, 133);
+     margin-left: 20px;
+     margin-right: 30px;
+     margin-top: 70px;
+}
+.nutrition:hover{
+      background-color: rgb(97, 246, 144);
+     cursor: pointer;
+}
+.para1{
+     text-align: center;
+      font-family: "Delius", cursive;
+      font-weight: bold;
+      color: rgb(91, 90, 90);
+      margin-top: 50px;
+      margin-bottom: 40px;
+}
+a{
+     padding: 0 7px 0 7px;
+     color: rgb(53, 199, 53);
+}
+a:hover{
+     color: blue;
+     text-decoration: none;
+}
